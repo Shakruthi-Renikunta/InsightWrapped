@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset and database
+data/raw/
+data/processed/
+*.db
+*.sqlite
+
+# Environment files
+.env
+
+# Power BI temporary files
+*.tmp
