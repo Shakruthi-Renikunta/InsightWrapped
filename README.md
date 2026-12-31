@@ -86,6 +86,14 @@ The interactive dashboard includes:
 6. Run `python/run_query.py`.
 7. Open `InsightWrapped.pbix` in Power BI Desktop.
 
+## Dashboard Preview
+
+### Business Overview
+![Business Overview](screenshots/business_overview.png)
+
+### Customer Analysis
+![Customer Analysis](screenshots/customer_analysis.png)
+
 ## Dataset Source
 [UCI Machine Learning Repository – Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail)
 
